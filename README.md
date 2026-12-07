@@ -2,6 +2,8 @@
 
 A script that generates synchronized, time-based codes for [fowl](https://github.com/casey/fowl) connections, enabling reliable communication without systematic code exchange using pre shared secrets.
 
+> **Disclaimer (December 2026, added with Claude Code):** I no longer use this tool myself. It relies on fowl, which is built on magic-wormhole, whose key exchange (SPAKE2 on the Ed25519 curve) belongs to the family of elliptic curves that late-2026 cryptography results suggest are weaker than assumed. Please check the latest cryptography news before relying on it for anything sensitive.
+
 ## Overview
 
 `fowlrot.sh` (for *fowl rotator*) is a wrapper around [fowl](https://github.com/meejah/fowl/) that automatically generates synchronized codes based on time. This eliminates the need to manually share codes between connecting parties, making `fowl` usage more seamless for my use cases.
